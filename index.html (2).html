@@ -65,7 +65,14 @@ h2{font-size:clamp(1.6rem,4vw,2.3rem);text-align:center;margin-bottom:12px;font-
 .steps .n{font:800 2rem 'Fraunces',serif;color:var(--acc)}
 .alt{background:var(--soft)}
 .doc{display:grid;grid-template-columns:240px 1fr;gap:34px;align-items:center;max-width:860px;margin:0 auto}
-.av{aspect-ratio:1;border-radius:50%;background:linear-gradient(135deg,var(--pri),var(--pri2));display:grid;place-items:center;font:800 4.4rem 'Fraunces',serif;color:#fff;box-shadow:0 0 0 8px var(--surface),0 0 0 11px var(--acc)}
+.doctor-photo {
+  width: 170px;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 0 0 8px var(--surface),
+              0 0 0 11px var(--acc);
+}
 .doc ul{padding-left:20px;margin:14px 0 0;color:var(--muted)}
 .q{font-style:italic}
 .who{margin-top:12px;font-weight:700;font-size:.9rem}
@@ -136,7 +143,9 @@ footer{padding:30px 0 20px;text-align:center;color:var(--muted);font-size:.8rem}
 </div></section>
 
 <section><div class="w"><div class="doc">
-  <img src="/photo.jpg" alt="Dr. Mehta" style="width:170px;height:170px;object-fit:cover;border-radius:50%;">
+  <img src="/photo.jpg"
+     alt="Dr. Mehta"
+     class="doctor-photo">
   <div>
     <h2 style="text-align:left">Dr. Mehta</h2>
     <p style="margin:8px 0 0;color:var(--muted)">Mehta Physio Care, Greater Noida ke physiotherapist. Kamar, gardan, ghutne aur khel ki chot ke ilaaj par kaam.</p>
