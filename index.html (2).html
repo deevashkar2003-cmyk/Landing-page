@@ -65,7 +65,16 @@ h2{font-size:clamp(1.6rem,4vw,2.3rem);text-align:center;margin-bottom:12px;font-
 .steps .n{font:800 2rem 'Fraunces',serif;color:var(--acc)}
 .alt{background:var(--soft)}
 .doc{display:grid;grid-template-columns:240px 1fr;gap:34px;align-items:center;max-width:860px;margin:0 auto}
-.doctor-photo {
+.av {
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: linear-gradient(135deg,var(--pri),var(--pri2));
+  display: grid;
+  place-items: center;
+  font: 800 4.4rem 'Fraunces',serif;
+  color: #fff;
+  box-shadow: 0 0 0 8px var(--surface),0 0 0 11px var(--acc);
+}
   width: 170px;
   height: 170px;
   object-fit: cover;
@@ -136,7 +145,7 @@ footer{padding:30px 0 20px;text-align:center;color:var(--muted);font-size:.8rem}
   <h2>Ilaaj kaise hota hai</h2>
   <p class="lead">Teen seedhe kadam. Har mareez ka plan alag banta hai.</p>
   <div class="grid">
-    <div class="card"><div class="n">1</div><h3>Jaanch</h3><p>Pehli visit me 30 minute poori jaanch, aur dard ki asli wajah dhoondhna.</p></div>
+    <div class="av">M</div>
     <div class="card"><div class="n">2</div><h3>Aapka plan</h3><p>Hath ka kaam, machine aur exercise ka plan, jo aapki zindagi ke hisaab se ho.</p></div>
     <div class="card"><div class="n">3</div><h3>Follow-up</h3><p>Har session me sudhaar dekha jata hai, aur ghar ke liye aasan exercise di jati hain.</p></div>
   </div>
