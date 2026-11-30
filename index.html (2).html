@@ -1,10 +1,12 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dr. Mehta – Physiotherapist, Greater Noida | Mehta Physio Care</title>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D9488'/%3E%3Ctext x='32' y='45' font-family='Arial' font-size='38' font-weight='700' text-anchor='middle' fill='white'%3EM%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D9488'/%3E%3Ctext x='32' y='45' font-family='Arial' font-size='38' font-weight='700' text-anchor='middle' fill='white'%3EM%3C/text%3E%3C/svg%3E">
 <style>
 :root{--bg:#f2faf8;--surface:#fff;--ink:#0e2b2b;--muted:#53706f;--pri:#0b8a7f;--pri2:#065f58;--acc:#ff7a45;--line:#d5e8e4;--soft:#e3f4f0;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -65,23 +67,7 @@ h2{font-size:clamp(1.6rem,4vw,2.3rem);text-align:center;margin-bottom:12px;font-
 .steps .n{font:800 2rem 'Fraunces',serif;color:var(--acc)}
 .alt{background:var(--soft)}
 .doc{display:grid;grid-template-columns:240px 1fr;gap:34px;align-items:center;max-width:860px;margin:0 auto}
-.av {
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: linear-gradient(135deg,var(--pri),var(--pri2));
-  display: grid;
-  place-items: center;
-  font: 800 4.4rem 'Fraunces',serif;
-  color: #fff;
-  box-shadow: 0 0 0 8px var(--surface),0 0 0 11px var(--acc);
-}
-  width: 170px;
-  height: 170px;
-  object-fit: cover;
-  border-radius: 50%;
-  box-shadow: 0 0 0 8px var(--surface),
-              0 0 0 11px var(--acc);
-}
+.av{aspect-ratio:1;border-radius:50%;background:linear-gradient(135deg,var(--pri),var(--pri2));display:grid;place-items:center;font:800 4.4rem 'Fraunces',serif;color:#fff;box-shadow:0 0 0 8px var(--surface),0 0 0 11px var(--acc)}
 .doc ul{padding-left:20px;margin:14px 0 0;color:var(--muted)}
 .q{font-style:italic}
 .who{margin-top:12px;font-weight:700;font-size:.9rem}
@@ -102,141 +88,249 @@ footer{padding:30px 0 20px;text-align:center;color:var(--muted);font-size:.8rem}
 </style>
 </head>
 <body>
-<header><div class="w"><div class="logo">Mehta Physio Care<small>DR. MEHTA, GREATER NOIDA</small></div><a class="btn" href="tel:+918535067778">Call</a></div></header>
 
-<div class="hero"><div class="w">
-  <span class="tag">Greater Noida me physiotherapy clinic</span>
-  <h1>Kamar aur gardan ke dard ka <em>sahi ilaaj</em>, bina operation ke</h1>
-  <p class="sub">Dr. Mehta ka ye chhota video dekho. Isme batate hain ki dard kyun wapas aata hai, aur uska asli ilaaj kya hai.</p>
-
-  <div class="vsl" id="vsl" role="button" tabindex="0" aria-label="Video chalao">
-    <div id="scenes"></div>
-    <div class="play" id="play"><span><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span><b>Video dekho (1 minute)</b></div>
-    <div class="bar"><i id="prog"></i></div>
+<header>
+  <div class="w">
+    <div class="logo">Mehta Physio Care<small>DR. MEHTA, GREATER NOIDA</small></div>
+    <a class="btn" href="tel:+918535067778">Call</a>
   </div>
-  <div class="cta">
-    <a class="btn p" id="wa1" href="#book">Appointment book karo</a>
-    <a class="btn" href="tel:+918535067778">Abhi call karo</a>
+</header>
+
+<div class="hero">
+  <div class="w">
+    <span class="tag">Physiotherapy Clinic in Greater Noida</span>
+    <h1>Effective <em>Back and Neck Pain Treatment</em>, Without Surgery</h1>
+    <p class="sub">Watch this short video by Dr. Mehta to understand why pain keeps coming back and how it can be treated.</p>
+
+    <div class="vsl" id="vsl" role="button" tabindex="0" aria-label="Play video">
+      <div id="scenes"></div>
+      <div class="play" id="play">
+        <span><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span>
+        <b>Watch Video (1 Minute)</b>
+      </div>
+      <div class="bar"><i id="prog"></i></div>
+    </div>
+
+    <div class="cta">
+      <a class="btn p" id="wa1" href="#book">Book an Appointment</a>
+      <a class="btn" href="tel:+918535067778">Call Now</a>
+    </div>
+
+    <div class="trust">
+      <div><b>30 min</b><span>Complete Initial Assessment</span></div>
+      <div><b>Personalised Plan</b><span>For Every Patient</span></div>
+      <div><b>Clear Communication</b><span>Treatment Explained Clearly</span></div>
+      <div><b>At-Home Exercises</b><span>After Every Session</span></div>
+    </div>
   </div>
-  
+</div>
 
-  <div class="trust">
-    <div><b>30 min</b><span>Pehli visit me poori jaanch</span></div>
-    <div><b>Alag plan</b><span>Har mareez ke liye</span></div>
-    <div><b>Saaf bhasha</b><span>Seedha samjhate hain</span></div>
-    <div><b>Ghar ki exercise</b><span>Har session ke baad</span></div>
+<section>
+  <div class="w">
+    <h2>Conditions We Treat</h2>
+    <p class="lead">If you are experiencing any of these conditions, an early assessment can help.</p>
+    <div class="grid">
+      <div class="card"><div class="ic">🦴</div><h3>Back Pain</h3><p>Pain caused by prolonged sitting or bending, slipped disc, and sciatica.</p></div>
+      <div class="card"><div class="ic">🧍</div><h3>Neck and Shoulder Pain</h3><p>Cervical pain, stiffness, and frozen shoulder.</p></div>
+      <div class="card"><div class="ic">🦵</div><h3>Knee Pain</h3><p>Arthritis, post-injury weakness, and post-surgery rehabilitation.</p></div>
+      <div class="card"><div class="ic">🏃</div><h3>Sports Injury</h3><p>Ligament injuries, muscle strains, and ankle sprains.</p></div>
+      <div class="card"><div class="ic">🧠</div><h3>Stroke and Neurological Conditions</h3><p>Rehabilitation to help regain walking ability and hand function after a stroke.</p></div>
+      <div class="card"><div class="ic">🤰</div><h3>Women's Physiotherapy</h3><p>Postpartum back pain and pelvic floor concerns.</p></div>
+    </div>
   </div>
-</div></div>
+</section>
 
-<section><div class="w">
-  <h2>In takleefon ka ilaaj hota hai</h2>
-  <p class="lead">Agar inme se koi dard aapko pareshan kar raha hai, to jaldi dikhana behtar hai.</p>
-  <div class="grid">
-    <div class="card"><div class="ic">🦴</div><h3>Kamar dard</h3><p>Lambe baithne ya jhukne se hone wala dard, slip disc aur sciatica.</p></div>
-    <div class="card"><div class="ic">🧍</div><h3>Gardan aur kandha</h3><p>Cervical, akda hua kandha, frozen shoulder.</p></div>
-    <div class="card"><div class="ic">🦵</div><h3>Ghutne ka dard</h3><p>Arthritis, chot ke baad ki kamzori, surgery ke baad rehab.</p></div>
-    <div class="card"><div class="ic">🏃</div><h3>Khel ki chot</h3><p>Ligament, muscle khinchna, ankle moch.</p></div>
-    <div class="card"><div class="ic">🧠</div><h3>Stroke aur nasein</h3><p>Lakwa ke baad chalna aur haath ka kaam wapas seekhna.</p></div>
-    <div class="card"><div class="ic">🤰</div><h3>Mahilaon ki physio</h3><p>Delivery ke baad kamar aur pelvic floor ki takleef.</p></div>
+<section class="alt">
+  <div class="w steps">
+    <h2>How Treatment Works</h2>
+    <p class="lead">Three simple steps. Every patient receives an individualised treatment plan.</p>
+    <div class="grid">
+      <div class="card"><div class="n">1</div><h3>Initial Assessment</h3><p>We understand your symptoms, medical history, and movement to identify your needs.</p></div>
+      <div class="card"><div class="n">2</div><h3>Your Treatment Plan</h3><p>A combination of hands-on therapy, equipment, and exercises tailored to your daily life.</p></div>
+      <div class="card"><div class="n">3</div><h3>Follow-up</h3><p>Your progress is reviewed at every session, with simple exercises to follow at home.</p></div>
+    </div>
   </div>
-</div></section>
+</section>
 
-<section class="alt"><div class="w steps">
-  <h2>Ilaaj kaise hota hai</h2>
-  <p class="lead">Teen seedhe kadam. Har mareez ka plan alag banta hai.</p>
-  <div class="grid">
-    <div class="av">M</div>
-    <div class="card"><div class="n">2</div><h3>Aapka plan</h3><p>Hath ka kaam, machine aur exercise ka plan, jo aapki zindagi ke hisaab se ho.</p></div>
-    <div class="card"><div class="n">3</div><h3>Follow-up</h3><p>Har session me sudhaar dekha jata hai, aur ghar ke liye aasan exercise di jati hain.</p></div>
+<section>
+  <div class="w">
+    <div class="doc">
+      <div class="av">M</div>
+      <div>
+        <h2 style="text-align:left">Dr. Mehta</h2>
+        <p style="margin:8px 0 0;color:var(--muted)">Physiotherapist at Mehta Physio Care, Greater Noida, providing care for back pain, neck pain, knee pain, and sports injuries.</p>
+        <ul>
+          <li>Personalised treatment plans based on each patient's needs and lifestyle</li>
+          <li>Listening to your concerns before recommending treatment</li>
+          <li>Clear explanations and transparent fees</li>
+        </ul>
+      </div>
+    </div>
   </div>
-</div></section>
+</section>
 
-<section><div class="w"><div class="doc">
-  <img src="/photo.jpg"
-     alt="Dr. Mehta"
-     class="doctor-photo">
-  <div>
-    <h2 style="text-align:left">Dr. Mehta</h2>
-    <p style="margin:8px 0 0;color:var(--muted)">Mehta Physio Care, Greater Noida ke physiotherapist. Kamar, gardan, ghutne aur khel ki chot ke ilaaj par kaam.</p>
-    <ul><li>Har mareez ke liye alag plan, jo uski zindagi ke hisaab se ho</li><li>Pehle poori baat sunna, phir ilaaj</li><li>Saaf bhasha me samjhate hain, koi chhupi fees nahi</li></ul>
+<section class="alt">
+  <div class="w">
+    <h2>Why Choose Us</h2>
+    <p class="lead">Understanding your concerns comes first. Treatment follows.</p>
+    <div class="grid">
+      <div class="card"><div class="ic">🩺</div><h3>Thorough Assessment</h3><p>Your first visit includes time to assess your condition and identify possible causes of pain.</p></div>
+      <div class="card"><div class="ic">📋</div><h3>Personalised Treatment Plan</h3><p>Treatment and exercises tailored to your age, work, and condition.</p></div>
+      <div class="card"><div class="ic">💬</div><h3>Clear Communication</h3><p>We explain your condition and the expected treatment duration in simple, clear language.</p></div>
+    </div>
   </div>
-</div></div></section>
+</section>
 
-<section class="alt"><div class="w">
-  <h2>Hamein kyun chunein</h2>
-  <p class="lead">Aapki takleef ko samajhna pehle, ilaaj baad me.</p>
-  <div class="grid">
-    <div class="card"><div class="ic">🩺</div><h3>Poori jaanch</h3><p>Dard ki asli wajah dhoondhne ke liye pehli visit me waqt diya jata hai.</p></div>
-    <div class="card"><div class="ic">📋</div><h3>Aapka apna plan</h3><p>Aapki umar, kaam aur takleef ke hisaab se ilaaj aur exercise.</p></div>
-    <div class="card"><div class="ic">💬</div><h3>Saaf baat</h3><p>Kya hua hai, kitna waqt lagega, sab seedhi bhasha me bataya jata hai.</p></div>
+<section>
+  <div class="w">
+    <h2>Frequently Asked Questions</h2>
+    <details><summary>How many sessions will I need?</summary><p>This depends on your condition. Dr. Mehta will provide an estimate after your initial assessment.</p></details>
+    <details><summary>What are the consultation fees?</summary><p>Fees vary depending on your condition and treatment. You can call or WhatsApp us to enquire in advance.</p></details>
+    <details><summary>Is physiotherapy painful?</summary><p>Most treatments are comfortable. If you experience any discomfort, please let us know immediately.</p></details>
+    <details><summary>Will I need surgery?</summary><p>Every case is different. This can only be determined after an assessment. Many patients benefit from physiotherapy.</p></details>
   </div>
-</div></section>
+</section>
 
-<section><div class="w">
-  <h2>Aksar pooche jane wale sawaal</h2>
-  <p class="lead"></p>
-  <details><summary>Kitne session lagenge?</summary><p>Ye aapki takleef par nirbhar karta hai. Pehli jaanch ke baad Dr. Mehta aapko andaaza batate hain.</p></details>
-  <details><summary>Fees kitni hai?</summary><p>Fees takleef aur ilaaj ke hisaab se alag hoti hai. Call ya WhatsApp karke pehle hi pooch sakte hain.</p></details>
-  <details><summary>Kya ilaaj me dard hota hai?</summary><p>Zyadatar ilaaj aaram se hota hai. Agar kuch asahaj lage, to turant bata sakte hain.</p></details>
-  <details><summary>Kya mujhe operation karwana padega?</summary><p>Har case alag hota hai. Jaanch ke baad hi pata chalta hai. Zyadatar mareezon me physio se aaram milta hai.</p></details>
-</div></section>
+<section class="alt" id="book">
+  <div class="w">
+    <h2>Book Your Appointment</h2>
+    <p class="lead">Fill out the form to continue to WhatsApp. We will get back to you soon.</p>
+    <form id="f">
+      <label>Your Name<input id="n" required placeholder="Enter your name"></label>
+      <label>Phone Number<input id="p" type="tel" inputmode="numeric" required placeholder="10-digit phone number"></label>
+      <label>What condition are you experiencing?
+        <select id="t">
+          <option>Back Pain</option>
+          <option>Neck or Shoulder Pain</option>
+          <option>Knee Pain</option>
+          <option>Sports Injury</option>
+          <option>Stroke or Neurological Condition</option>
+          <option>Other</option>
+        </select>
+      </label>
+      <button class="btn p" type="submit">Book via WhatsApp</button>
+    </form>
 
-<section class="alt" id="book"><div class="w">
-  <h2>Apni appointment book karo</h2>
-  <p class="lead">Form bharo, WhatsApp khulega. Hum jaldi jawab denge.</p>
-  <form id="f">
-    <label>Aapka naam<input id="n" required placeholder="Naam likho"></label>
-    <label>Phone number<input id="p" type="tel" inputmode="numeric" required placeholder="10 digit number"></label>
-    <label>Takleef kya hai?<select id="t"><option>Kamar dard</option><option>Gardan ya kandha</option><option>Ghutne ka dard</option><option>Khel ki chot</option><option>Stroke ya nasein</option><option>Kuch aur</option></select></label>
-    <button class="btn p" type="submit">WhatsApp par book karo</button>
-  </form>
-  <div class="info" style="margin-top:38px">
-    <div class="card"><h3>Clinic ka pata</h3><p>Mehta Physio Care, Greater Noida, Delhi NCR</p></div>
-    <div class="card"><h3>Samay</h3><p>Samay jaanne ke liye call ya WhatsApp karein. Pehle se appointment lena behtar hai.</p></div>
-    <div class="card"><h3>Phone</h3><p><a href="tel:+918535067778">+91 85350 67778</a><br><a href="https://maps.google.com/?q=Mehta+Physio+Care+Greater+Noida" target="_blank" rel="noopener">Map me dekho</a></p></div>
+    <div class="info" style="margin-top:38px">
+      <div class="card"><h3>Clinic Address</h3><p>Mehta Physio Care, Greater Noida, Delhi NCR</p></div>
+      <div class="card"><h3>Hours</h3><p>Please call or WhatsApp us to confirm our hours. Booking an appointment in advance is recommended.</p></div>
+      <div class="card"><h3>Phone</h3><p><a href="tel:+918535067778">+91 85350 67778</a><br><a href="https://maps.google.com/?q=Mehta+Physio+Care+Greater+Noida" target="_blank" rel="noopener">View on Map</a></p></div>
+    </div>
   </div>
-</div></section>
+</section>
 
-<footer><div class="w">© 2026 Mehta Physio Care, Greater Noida. Natije har mareez me alag ho sakte hain. Is page par di gayi jaankari doctor ki salah ka vikalp nahi hai.</div></footer>
+<footer>
+  <div class="w">© 2026 Mehta Physio Care, Greater Noida. Results may vary from patient to patient. The information on this page is not a substitute for professional medical advice.</div>
+</footer>
 
-<div class="dock"><a class="btn" href="tel:+918535067778">Call</a><a class="btn p" href="#book">Book karo</a></div>
+<div class="dock">
+  <a class="btn" href="tel:+918535067778">Call</a>
+  <a class="btn p" href="#book">Book Now</a>
+</div>
 
 <script>
 (function(){
-  var VIDEO_URL="";  // Asli video ka embed link yahan daalo, jaise https://www.youtube.com/embed/XXXX
+  var VIDEO_URL="";
   var NUM="918535067778";
+
   var S=[
-    ["Subah uthte hi kamar akad jati hai?","Aap akele nahi hain. Bahut se log yahi jhel rahe hain.","#0b8a7f","#065f58",""],
-    ["Dawa se dard dabta hai, jaata nahi","Jab tak asli wajah na milegi, dard wapas aata rahega.","#6a4cc3","#2f2a7a",""],
-    ["Hamara 3 kadam ka plan","Jaanch, aapka plan, aur follow-up. Bas itna saaf.","#ff7a45","#b0391a","3"],
-    ["Main hoon Dr. Mehta","Greater Noida me Mehta Physio Care me aapki seva ke liye.","#0b8a7f","#04403b","M"],
-    ["Aaj hi pehli visit book karo","Neeche ka button dabao, aur WhatsApp par baat karo.","#ff7a45","#7a2a0d",""]
+    ["Does your back feel stiff when you wake up?","You are not alone. Many people experience the same problem.","#0b8a7f","#065f58",""],
+    ["Medication may ease the pain, but the problem can remain","If the underlying cause is not addressed, the pain may return.","#6a4cc3","#2f2a7a",""],
+    ["Our 3-Step Treatment Plan","Assessment, a personalised plan, and follow-up. Simple and clear.","#ff7a45","#b0391a","3"],
+    ["I am Dr. Mehta","Here to support you at Mehta Physio Care, Greater Noida.","#0b8a7f","#04403b","M"],
+    ["Book Your First Visit Today","Tap the button below to get in touch on WhatsApp.","#ff7a45","#7a2a0d",""]
   ];
-  var box=document.getElementById("vsl"),sc=document.getElementById("scenes"),play=document.getElementById("play"),prog=document.getElementById("prog");
+
+  var box=document.getElementById("vsl");
+  var sc=document.getElementById("scenes");
+  var play=document.getElementById("play");
+  var prog=document.getElementById("prog");
   var DUR=6,total=S.length*DUR,t=0,timer=null,cur=-1;
-  if(VIDEO_URL){play.style.display="none";prog.parentNode.style.display="none";var fr=document.createElement("iframe");fr.src=VIDEO_URL;fr.allow="autoplay; encrypted-media; picture-in-picture";fr.allowFullscreen=true;box.appendChild(fr);box.style.cursor="default";return init2();}
+
+  if(VIDEO_URL){
+    play.style.display="none";
+    prog.parentNode.style.display="none";
+    var fr=document.createElement("iframe");
+    fr.src=VIDEO_URL;
+    fr.allow="autoplay; encrypted-media; picture-in-picture";
+    fr.allowFullscreen=true;
+    box.appendChild(fr);
+    box.style.cursor="default";
+    return init2();
+  }
+
   S.forEach(function(s){
-    var d=document.createElement("div");d.className="sc";d.style.setProperty("--a",s[2]);d.style.setProperty("--b",s[3]);
-    var h=document.createElement("h3");h.textContent=s[0];var p=document.createElement("p");p.textContent=s[1];
-    d.appendChild(h);d.appendChild(p);
-    if(s[4]){var b=document.createElement("div");b.className="badge";b.textContent=s[4];d.appendChild(b);}
+    var d=document.createElement("div");
+    d.className="sc";
+    d.style.setProperty("--a",s[2]);
+    d.style.setProperty("--b",s[3]);
+    var h=document.createElement("h3");
+    h.textContent=s[0];
+    var p=document.createElement("p");
+    p.textContent=s[1];
+    d.appendChild(h);
+    d.appendChild(p);
+    if(s[4]){
+      var b=document.createElement("div");
+      b.className="badge";
+      b.textContent=s[4];
+      d.appendChild(b);
+    }
     sc.appendChild(d);
   });
-  function show(i){if(i===cur)return;cur=i;[].forEach.call(sc.children,function(c,k){c.classList.toggle("on",k===i);});}
-  function tick(){t+=0.1;if(t>=total){clearInterval(timer);timer=null;t=0;play.style.display="grid";play.querySelector("b").textContent="Dobara dekho";prog.style.width="100%";return;}
-    prog.style.width=(t/total*100)+"%";show(Math.min(S.length-1,Math.floor(t/DUR)));}
-  function toggle(){
-    if(timer){clearInterval(timer);timer=null;play.style.display="grid";play.querySelector("b").textContent="Aage chalao";}
-    else{play.style.display="none";if(t===0){cur=-1;}show(Math.floor(t/DUR));timer=setInterval(tick,100);}
+
+  function show(i){
+    if(i===cur)return;
+    cur=i;
+    [].forEach.call(sc.children,function(c,k){
+      c.classList.toggle("on",k===i);
+    });
   }
+
+  function tick(){
+    t+=0.1;
+    if(t>=total){
+      clearInterval(timer);
+      timer=null;
+      t=0;
+      play.style.display="grid";
+      play.querySelector("b").textContent="Watch Again";
+      prog.style.width="100%";
+      return;
+    }
+    prog.style.width=(t/total*100)+"%";
+    show(Math.min(S.length-1,Math.floor(t/DUR)));
+  }
+
+  function toggle(){
+    if(timer){
+      clearInterval(timer);
+      timer=null;
+      play.style.display="grid";
+      play.querySelector("b").textContent="Resume Video";
+    }else{
+      play.style.display="none";
+      if(t===0){cur=-1;}
+      show(Math.floor(t/DUR));
+      timer=setInterval(tick,100);
+    }
+  }
+
   box.addEventListener("click",toggle);
-  box.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();toggle();}});
+  box.addEventListener("keydown",function(e){
+    if(e.key==="Enter"||e.key===" "){
+      e.preventDefault();
+      toggle();
+    }
+  });
+
   show(0);
   init2();
+
   function init2(){
     document.getElementById("f").addEventListener("submit",function(e){
       e.preventDefault();
-      var m="Namaste Dr. Mehta, main "+document.getElementById("n").value+" hoon. Mujhe "+document.getElementById("t").value+" ki takleef hai. Appointment chahiye. Mera number: "+document.getElementById("p").value;
+      var m="Hello Dr. Mehta, my name is "+document.getElementById("n").value+". I am experiencing "+document.getElementById("t").value+". I would like to book an appointment. My phone number is: "+document.getElementById("p").value;
       window.open("https://wa.me/"+NUM+"?text="+encodeURIComponent(m),"_blank");
     });
   }
@@ -244,3 +338,4 @@ footer{padding:30px 0 20px;text-align:center;color:var(--muted);font-size:.8rem}
 </script>
 </body>
 </html>
+
